@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To My Celia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <!-- Background music: "I Like Her" by Mac DeMarco - put song.mp3 in folder -->
+  <audio id="bg-music" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="music-toggle" title="Play / Pause music">♫</button>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-subtitle">A Little Something For You</p>
+      <h1>Happy Valentine's Day</h1>
+      <p class="hero-name">— For Celia ♡</p>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll For More</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </header>
+
+  <section class="poem-section">
+    <h2>A Little Poem That Makes Me Think Of You</h2>
+    <!-- 
+      ✏️ WRITE YOUR POEM HERE ✏️
+      - Put your special poem photo as poem-photo.jpg next to index.html
+        (or change the src below to match your file name).
+      - Replace the lines in .poem-text with your own poem.
+    -->
+    <div class="poem-card">
+      <!-- Top-left polaroid -->
+      <div class="poem-polaroid poem-polaroid-left">
+        <img src="poem-photo-1.png" alt="Us" class="poem-polaroid-image">
+        <p class="poem-polaroid-caption">Our moment</p>
+      </div>
+      <!-- Middle-right polaroid -->
+      <div class="poem-polaroid poem-polaroid-right">
+        <img src="poem-photo-2.png" alt="Us" class="poem-polaroid-image">
+        <p class="poem-polaroid-caption">For you</p>
+      </div>
+      <!-- Bottom-left polaroid -->
+      <div class="poem-polaroid poem-polaroid-bottom-left">
+        <img src="poem-photo-3.png" alt="Us" class="poem-polaroid-image">
+        <p class="poem-polaroid-caption">With you</p>
+      </div>
+      <div class="poem-text">
+        <p>If you asked me how many times you came to my mind<br>I would say once<br>because you came<br>and never left</p>
+        <p>All roads lead to you<br>even the ones I took to forget you</p>
+        <p>You are killing me<br>and you are keeping me from dying<br>that is love</p>
+        <p>If a thousand others loved you<br>their love would be a drop<br>compared to my ocean</p>
+        <p>They asked, 'Do you love her to death?'<br>I said, 'Speak of her over my grave<br>and watch how she brings me back to life.'</p>
+        <p>I used to dream of drinking tea with you at night<br>to be partners in happiness and joy</p>
+        <p>Believe me, my dear<br>it warms my heart even if you are far away<br>not because I love you less<br>but because I love you more</p>
+        <p>A university degree, four books, hundreds of articles<br>and I still make mistakes when reading<br>You wrote me 'good morning'<br>and I read it as 'I love you.'</p>
+        <p class="poem-credit">— Mahmoud Darwish</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="just-for-you-section">
+    <h2>Just for You</h2>
+    <p class="just-for-you-subtitle">You Know I Had To Do It</p>
+    <div class="cassette-wrap">
+      <div class="cassette">
+        <div class="cassette-label">
+          <div class="cassette-label-row">
+            <span class="cassette-deco cassette-hearts">♡ ♡</span>
+            <span class="cassette-title">To My Albo</span>
+            <span class="cassette-deco cassette-rose">🌹</span>
+          </div>
+          <a id="playlist-link" class="cassette-window" href="#" target="_blank" rel="noopener" title="Open playlist">
+            <span class="cassette-window-inner">
+              <span class="cassette-reel cassette-reel-left"></span>
+              <span class="cassette-reel cassette-reel-right"></span>
+              <span class="cassette-tape-strip"></span>
+              <span class="cassette-play-text">♫ Play playlist</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="photos-section">
+    <h2>My Top 10 Favorite Moments of Us</h2>
+    <p class="photos-hint">Click Each Envelope To Reveal A Favorite Moment</p>
+    <div class="envelopes">
+      <div class="envelope" data-envelope="1">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo1.png" alt="Our moment">
+          <p class="envelope-caption">our first official picture</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="2">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo2.png" alt="Our moment">
+          <p class="envelope-caption">best beach day ever</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="3">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo3.png" alt="Our moment">
+          <p class="envelope-caption">i just love this pic lol</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="4">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo4.png" alt="Our moment">
+          <p class="envelope-caption">our private pool with Monsieur Le Crabbe</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="5">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo5.png" alt="Our moment">
+          <p class="envelope-caption">bartender please wehde pepsi diet</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="6">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo6.png" alt="Our moment">
+          <p class="envelope-caption">experiencing the mundane life with you</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="7">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo7.png" alt="Our moment">
+          <p class="envelope-caption">Omar Would you rather...</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="8">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo8.png" alt="Our moment">
+          <p class="envelope-caption">an icon honestly</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="9">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo9.png" alt="Our moment">
+          <p class="envelope-caption">i also just really love this pic</p>
+        </div>
+      </div>
+      <div class="envelope" data-envelope="10">
+        <div class="envelope-outer">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-hint">Click To Open</span>
+          </div>
+        </div>
+        <div class="envelope-content">
+          <img src="photos/photo10.png" alt="Our moment">
+          <p class="envelope-caption">my personal favorite pic together</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reasons-section jar-closed" id="reasons-section">
+    <h2>53 Reasons Why I Love You</h2>
+    <p class="reasons-jar-hint">Click The Jar To Open It</p>
+    <div class="reasons-jar-wrap" id="reasons-jar-wrap">
+      <div class="reasons-jar" id="reasons-jar">
+        <span class="reasons-jar-label">top secret: do not open!</span>
+      </div>
+    </div>
+    <div class="reasons-grid" id="reasons-grid">
+      <div class="reason-card" data-reason="1"><span class="reason-heart">♥</span><p>The way you laugh</p></div>
+      <div class="reason-card" data-reason="2"><span class="reason-heart">♥</span><p>The way you cuddle with me</p></div>
+      <div class="reason-card" data-reason="3"><span class="reason-heart">♥</span><p>The way you dress (Arab man toxicity to the side)</p></div>
+      <div class="reason-card" data-reason="4"><span class="reason-heart">♥</span><p>The way your face lights up when you see me</p></div>
+      <div class="reason-card" data-reason="5"><span class="reason-heart">♥</span><p>Your beautiful big eyes that take up half your face</p></div>
+      <div class="reason-card" data-reason="6"><span class="reason-heart">♥</span><p>The way you randomly send me selfies throughout the day</p></div>
+      <div class="reason-card" data-reason="7"><span class="reason-heart">♥</span><p>The way you say "ya ein"</p></div>
+      <div class="reason-card" data-reason="8"><span class="reason-heart">♥</span><p>The way you love me</p></div>
+      <div class="reason-card" data-reason="9"><span class="reason-heart">♥</span><p>The way you get jealous of my little students</p></div>
+      <div class="reason-card" data-reason="10"><span class="reason-heart">♥</span><p>The way you take care of me</p></div>
+      <div class="reason-card" data-reason="11"><span class="reason-heart">♥</span><p>The way you make me feel wanted</p></div>
+      <div class="reason-card" data-reason="12"><span class="reason-heart">♥</span><p>Your craziness</p></div>
+      <div class="reason-card" data-reason="13"><span class="reason-heart">♥</span><p>The way you're the life of the party everywhere you go</p></div>
+      <div class="reason-card" data-reason="14"><span class="reason-heart">♥</span><p>The way you tedalla3e 3layye</p></div>
+      <div class="reason-card" data-reason="15"><span class="reason-heart">♥</span><p>The way you appreciate every small thing I do</p></div>
+      <div class="reason-card" data-reason="16"><span class="reason-heart">♥</span><p>The way you trusted me</p></div>
+      <div class="reason-card" data-reason="17"><span class="reason-heart">♥</span><p>When you tell me how proud you are of me</p></div>
+      <div class="reason-card" data-reason="18"><span class="reason-heart">♥</span><p>The way you kiss me</p></div>
+      <div class="reason-card" data-reason="19"><span class="reason-heart">♥</span><p>The way your voice sounds</p></div>
+      <div class="reason-card" data-reason="20"><span class="reason-heart">♥</span><p>The way you're a social butterfly</p></div>
+      <div class="reason-card" data-reason="21"><span class="reason-heart">♥</span><p>The way you get mad at me just so I can love on you</p></div>
+      <div class="reason-card" data-reason="22"><span class="reason-heart">♥</span><p>Little Celia pics were also honestly a big reason</p></div>
+      <div class="reason-card" data-reason="23"><span class="reason-heart">♥</span><p>The way you say "whatever"</p></div>
+      <div class="reason-card" data-reason="24"><span class="reason-heart">♥</span><p>The way your cheeks look when you smile</p></div>
+      <div class="reason-card" data-reason="25"><span class="reason-heart">♥</span><p>The way I can dance with you for hours</p></div>
+      <div class="reason-card" data-reason="26"><span class="reason-heart">♥</span><p>The way you btej2re when I do something dumb</p></div>
+      <div class="reason-card" data-reason="27"><span class="reason-heart">♥</span><p>When you support me in everything I do</p></div>
+      <div class="reason-card" data-reason="28"><span class="reason-heart">♥</span><p>The way I can easily trust you</p></div>
+      <div class="reason-card" data-reason="29"><span class="reason-heart">♥</span><p>The way you say "anyways"</p></div>
+      <div class="reason-card" data-reason="30"><span class="reason-heart">♥</span><p>The way I know you're going to be the best wife ever</p></div>
+      <div class="reason-card" data-reason="31"><span class="reason-heart">♥</span><p>Your impeccable music taste</p></div>
+      <div class="reason-card" data-reason="32"><span class="reason-heart">♥</span><p>The way you take care of everyone around you, even stray cats</p></div>
+      <div class="reason-card" data-reason="33"><span class="reason-heart">♥</span><p>The way you want to experience life with me</p></div>
+      <div class="reason-card" data-reason="34"><span class="reason-heart">♥</span><p>The way you look at me</p></div>
+      <div class="reason-card" data-reason="35"><span class="reason-heart">♥</span><p>The way you can easily connect and talk to anyone</p></div>
+      <div class="reason-card" data-reason="36"><span class="reason-heart">♥</span><p>Your cute nose</p></div>
+      <div class="reason-card" data-reason="37"><span class="reason-heart">♥</span><p>The way you're possessive over me</p></div>
+      <div class="reason-card" data-reason="38"><span class="reason-heart">♥</span><p>The way we take pics together</p></div>
+      <div class="reason-card" data-reason="39"><span class="reason-heart">♥</span><p>The way you dance</p></div>
+      <div class="reason-card" data-reason="40"><span class="reason-heart">♥</span><p>The way we had our first kiss</p></div>
+      <div class="reason-card" data-reason="41"><span class="reason-heart">♥</span><p>The way you smile</p></div>
+      <div class="reason-card" data-reason="42"><span class="reason-heart">♥</span><p>The way you vlog every date we go to</p></div>
+      <div class="reason-card" data-reason="43"><span class="reason-heart">♥</span><p>The way you walk</p></div>
+      <div class="reason-card" data-reason="44"><span class="reason-heart">♥</span><p>The way you gave me a chance after a very bad first date</p></div>
+      <div class="reason-card" data-reason="45"><span class="reason-heart">♥</span><p>The way I know you're going to be the best mom ever</p></div>
+      <div class="reason-card" data-reason="46"><span class="reason-heart">♥</span><p>The way you talk</p></div>
+      <div class="reason-card" data-reason="47"><span class="reason-heart">♥</span><p>The way you can yap for hours</p></div>
+      <div class="reason-card" data-reason="48"><span class="reason-heart">♥</span><p>Your curly hair</p></div>
+      <div class="reason-card" data-reason="49"><span class="reason-heart">♥</span><p>The way you're so cultured in everything we talk about</p></div>
+      <div class="reason-card" data-reason="50"><span class="reason-heart">♥</span><p>The way you don't take shit from anyone</p></div>
+      <div class="reason-card" data-reason="51"><span class="reason-heart">♥</span><p>The way you easily communicate with me when I fuck up</p></div>
+      <div class="reason-card" data-reason="52"><span class="reason-heart">♥</span><p>The way your mind works</p></div>
+      <div class="reason-card reason-card-last" data-reason="53"><span class="reason-heart">♥</span><p>The way you said to me "I don't wanna love you"</p></div>
+    </div>
+  </section>
+
+  <section class="coupon-section">
+    <h2>1 Time Use</h2>
+    <div class="coupon-wrap">
+      <div class="coupon">
+        <div class="coupon-main">
+          <p class="coupon-redeem">♥ REDEEM FOR ONE ♥</p>
+          <p class="coupon-offer">Foot massage</p>
+          <p class="coupon-valid">Valid : anytime you want</p>
+          <p class="coupon-by">by : your bissi</p>
+          <div class="coupon-photo-area">
+            <!-- Put your photo here: save as coupon-photo.jpg (or .png) next to index.html -->
+            <img src="coupon-photo.png" alt="Your photo" class="coupon-photo">
+          </div>
+        </div>
+        <div class="coupon-stub">
+          <span class="coupon-stub-label">1 TIME USE</span>
+          <span class="coupon-stub-gift">Little Gift</span>
+          <div class="coupon-barcode" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="message-section">
+    <h2>A Letter For You</h2>
+    <!-- 
+      ✏️ WRITE YOUR LETTER HERE ✏️
+      - Put your special photo in this layout:
+        * Save your image next to index.html as: letter-photo.jpg
+        * Or change the src below to match your file name.
+      - Replace the text paragraphs with your own words.
+      - The last line (with class "letter-signature") is the big script-style sentence at the bottom.
+    -->
+    <div class="letter">
+      <div class="letter-text">
+          <!-- Letter polaroids - overlapping, float left so text wraps around -->
+          <div class="letter-photo-area">
+            <div class="polaroid polaroid-letter-left">
+              <img src="letter-photo-1.png" alt="Us" class="polaroid-image">
+              <p class="polaroid-caption">My love</p>
+            </div>
+            <div class="polaroid polaroid-letter-right">
+              <img src="letter-photo-2.png" alt="Us" class="polaroid-image">
+              <p class="polaroid-caption">Us together</p>
+            </div>
+          </div>
+          <p>
+            Hello my albo
+          </p>
+          <p>
+            I have no idea how to start this other than to tell you how grateful I am to have met someone like you in my life. No one has ever dominated my heart in such a short period of time. The world will never have enough words to help me describe my love for you. 3anjad I truly believe we were meant for each other; you're so special to me. Bas koon maaik everything feels right and I never want to let go of you. I liked you from the moment you asked me to redo my stupid dabke (in hindsight my favorite dance ever) and I was just drawn to you from then on: I couldn't take my eyes off of you, and from then on I knew the world beautiful is just another way of saying "Celia". I want to get to know everything about you, I wanted to learn you, I wanted to be part of your life one way or the other and I feel so lucky I get to call you my lover.
+          </p>
+          <p>
+            I always wish we relive our days together, every memory with you is so precious to me. I cherish every second I spend with you. I only ever felt truly alive when you told me to go get ice cream after a horrible, horrible first date. And I know we'll have the rest of our lives so many new memories that I can hold on to because I WILL hold onto to you until my last breath. I want to experience everything this world can offer through your eyes.
+          </p>
+          <p>
+            Since the moment we spoke I felt like I've known you all my life. I legitimately started to believe in love when I experienced it with you (sorry I love bombed you lol). I love the way I feel when I'm with you, I love the way all my problems disappear when I'm with you. Your existence as a person is so beautiful: you talk beautifully, you think beautifully, you act beautifully, you ARE beauty. I just have this urge to love you and make you feel like you're the most loved person on earth.
+          </p>
+          <p>
+            I can go on and on about how beautiful you are but it's honestly the least interesting thing about you. I love how passionate you are, I love your laugh, I love when your eyes get big when I say something stupid and that's the person I want to love, that's the person that I fell head over heels for, that's the person that I want to marry, that's the person I wanna have kids with and grow old with, that's the person I want to share my last days with. I love your soul. I love the essence of you. I love your existence.
+          </p>
+          <p>
+            In 3 days, you gave me more joy than I've ever known in a lifetime of living, you truly feel like home wherever we are, if it was just cuddling in bed not wanting to go out because we feel so comfy, or a fancy restaurant where we're talking like we're the only one there, or in a party where I can't stop looking at your eyes while you're running away from the camera man. I truly feel like I'm the luckiest person alive to call you as my lover, my friend and my future wife.
+          </p>
+          <p>
+            I don't want to love you
+          </p>
+          <p class="letter-signature">
+            From your Omar<br>Love you forever.
+          </p>
+        </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Made with love for you</p>
+    <p class="footer-heart">♡</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

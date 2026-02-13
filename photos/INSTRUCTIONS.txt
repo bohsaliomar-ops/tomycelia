@@ -1,0 +1,9 @@
+HOW TO ADD YOUR PHOTOS
+======================
+
+1. Copy your photo files into THIS folder (the "photos" folder)
+2. Rename them: photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg, photo5.jpg, photo6.jpg
+3. Use .jpg or .jpeg (or .png - then update index.html to say photo1.png instead of photo1.jpg)
+
+That's it! The website will show them in the "Our Moments" section.
+If you have fewer than 6 photos, that's fine - only the ones you add will show.
